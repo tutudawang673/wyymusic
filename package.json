@@ -19,7 +19,8 @@
   "devDependencies": {
     "@vitejs/plugin-vue": "^6.1.1",
     "vite": "^8.4.2",
-    "vite-plugin-vue-devtools": "^8.2.1"
+    "vite-plugin-vue-devtools": "^8.2.1",
+    "wrangler": "^4.177.0"
   },
   "engines": {
     "node": "^22.18.0 || >=24.12.0"

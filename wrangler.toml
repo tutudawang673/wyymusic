@@ -1,0 +1,14 @@
+name = "wyymusic"
+main = "worker/index.js"
+compatibility_date = "2025-01-01"
+
+# 前端静态资源（Vite 构建产物）
+[assets]
+directory = "./dist"
+not_found_handling = "single-page-application"
+
+# 环境变量：上游 NetEase API 服务地址
+# 部署后在 Cloudflare Dashboard → Workers → wyymusic → Settings → Variables 中设置
+# 或通过 wrangler secret 设置敏感值
+[vars]
+# API_BASE_URL = "https://your-netease-api.example.com"
